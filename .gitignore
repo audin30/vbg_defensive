@@ -1,0 +1,34 @@
+# Secrets and site-specific config
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+*.pgpass
+.pgpass
+*.pem
+*.key
+
+# Claude Code local state
+.claude/settings.local.json
+.claude/*.lock
+.claude/scheduled_tasks*
+
+# Real scan results, reports and agent handoffs (contain host/IP/finding data)
+scans/
+reports/
+from_offensive_agent/
+for_offensive_agent/
+
+# Scan/tool output wherever it lands
+*.log
+*.gnmap
+*.nmap
+*.xml
+nikto_*.txt
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

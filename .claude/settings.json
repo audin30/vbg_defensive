@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__postgres__query"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(claude mcp get:*)"
+    ]
+  }
+}

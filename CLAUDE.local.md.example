@@ -1,0 +1,6 @@
+# Site-specific settings (copy to CLAUDE.local.md, which is gitignored)
+
+- DB: `vuln_data` on <db-host>:5432, user `<read-only-user>` (via user-scope MCP server `postgres`).
+- Scanner host: <hostname> (<ip>).
+- Authorized LAN scan scope: <a.b.c>.0/24 only.
+- LAN baseline: `scans/SUMMARY.md` (<date>). Join LAN results to asset inventories by MAC, not by private IP.
